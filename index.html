@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Windows 8 Menu</title>
+    <style>
+        .fl{
+            display: flex;
+            background-color: black;
+        }
+        .container{
+            display: grid;
+            grid-template-columns: repeat(6, 100px);
+            grid-template-rows: repeat(4,100px);
+            gap: 8px;
+            margin: 10px;
+            background-color: black;
+        }
+        .small-grid{
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);   /* свободное место делится на 2 части  */
+            grid-template-rows: repeat(2,1fr);  /* свободное место делится на 2 части  */
+            gap: 8px;
+        }
+        .box{
+            background-color: red;
+        }
+        .bigbox{
+            grid-column: span 2;
+        }
+        .tallbox{
+            grid-row: span 2;
+        }
+
+        .dbluebox{
+            background-color: blue;
+        }
+        .purpbox{
+            background-color: purple;
+        }
+        .orangebox{
+            background-color:rgb(230, 111, 15);
+        }
+        .greenbox{
+            background-color: green;
+        }
+        .wbluebox{
+            background-color: dodgerblue;
+        }
+        .cyanbox{
+            background-color: cyan;
+        }
+        .greybox{
+            background-color: grey;
+        }
+        .pinkbox{
+            background-color: pink;
+        }
+    
+    </style>
+</head>
+<body>
+        
+       <div class="fl">
+        <div class="container">
+
+            <div class="box bigbox wbluebox" alt="Mail"></div>
+            <div class="box bigbox purpbox" alt="Calendar"></div>
+            <div class="box wbluebox" alt="Explorer"></div>
+
+            <div class="small-grid">
+            <div class = "box redbox" alt="video"></div> 
+            <div class = "box orangebox" alt="audio"></div>
+            <div class = "box greenbox" alt="xboxgames"></div>
+            <div class = "box purpbox" alt="photomaker"></div>
+            </div>
+
+            <div class="box bigbox purpbox" alt="news"></div>
+            <div class="box bigbox greenbox" alt="finance"></div>
+            <div class="box orangebox" alt="tips"></div>
+            <div class="box dbluebox" alt="onedrive"></div>
+            <div class="box orangebox" alt="people"></div>
+            <div class="box wbluebox" alt="skype"></div>
+            <div class="box tallbox bigbox wbluebox" alt="weather"></div>
+            <div class="box cyanbox" alt="photos"></div>
+            <div class="box purpbox" alt="onenote"></div>
+            <div class="box orangebox" alt="desktop"></div>
+
+            <div class="small-grid">
+            <div class="box dbluebox" alt="This PC"></div> 
+            <div class = "box purpbox" alt="settings"></div>
+            <div class = "box greybox" alt="explorer"></div>
+            <div class = "box bluebox" alt="explorer2"></div>
+            </div>
+            
+            <div class="box bigbox pinkbox" alt="News"></div>
+
+            
+       </div>
+</body>
+</html>
